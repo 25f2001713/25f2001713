@@ -1,171 +1,210 @@
-<!-- ============================================================ -->
-<!-- 👾 PIXELATED RETRO HEADER                                     -->
-<!-- ============================================================ -->
+
 <div align="center">
+<!-- 
+```text
+███╗   ███╗ █████╗ ████████╗██████╗ ██╗██╗  ██╗
+████╗ ████║██╔══██╗╚══██╔══╝██╔══██╗██║╚██╗██╔╝
+██╔████╔██║███████║   ██║   ██████╔╝██║ ╚███╔╝
+██║╚██╔╝██║██╔══██║   ██║   ██╔══██╗██║ ██╔██╗
+██║ ╚╝ ██║██║  ██║   ██║   ██║  ██║██║██╔╝ ██╗
+╚═╝    ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
+``` -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=39FF14&background=0D1117&center=true&vCenter=true&width=700&lines=%3E+SYSTEM+ONLINE...;WELCOME+TO+25F2001713;DEBANSU+MONDAL+%2F%2F+DEV;INSERT+COIN+TO+START_" alt="Typing SVG" />
+### `> SYSTEM ONLINE // WELCOME TO MY DIGITAL WORLD_`
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile;Learning+%7C+Building+%7C+Exploring;One+commit+at+a+time..." />
 
-<img src="https://img.shields.io/badge/LVL-19_IT_UNDERGRAD-39FF14?style=for-the-badge&labelColor=0D1117" alt="Level"/>
-<img src="https://img.shields.io/badge/GUILD-IIT_MADRAS_BS_%26_JU_IT-00F0FF?style=for-the-badge&labelColor=0D1117" alt="Education"/>
-<img src="https://img.shields.io/badge/MODE-BUILDING_%26_SHIPPING-FFC90E?style=for-the-badge&labelColor=0D1117" alt="Mode"/>
-<img src="https://komarev.com/ghpvc/?username=25f2001713&style=for-the-badge&color=39FF14&label=PLAYER+VISITS&labelColor=0D1117" alt="Profile Views"/>
+![Profile Views](https://komarev.com/ghpvc/?username=25f2001713&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-<!-- ============================================================ -->
-<!-- 01 // ABOUT ME                                               -->
-<!-- ============================================================ -->
-### `01 // CHARACTER_SHEET`
-```text
-$ whoami --pixel-profile
-┌────────────────────────────────────────────────────────────────┐
-│ PLAYER    : Debansu Mondal (alias: 25f2001713)                 │
-│ CLASS     : Full-Stack Builder & Data Science Explorer         │
-│ QUESTS    : B.E. IT @ Jadavpur University (Salt Lake)          │
-│             BS Data Science @ IIT Madras (Diploma Phase)       │
-│ ROLE      : Google Gemini Student Ambassador 2026              │
-│ STATUS    : [ ONLINE ] // Grinding DSA, ML & Web Systems       │
-│ ENERGY    : ██████████ 100% CURIOSITY                          │
-└────────────────────────────────────────────────────────────────┘
+## 🟢 01 // ABOUT ME
+
+```bash
+$ whoami
 ```
 
-I turn caffeine, terminal commands, and curiosity into working software. Currently balancing undergraduate engineering, data science coursework, and open-source exploration—one commit at a time.
+Hey there! 👋 I'm **25f2001713**.
+
+I'm a beginner developer who is passionate about technology, programming, and learning new things.
+
+- 🌱 Currently learning and improving my coding skills.
+- 💻 Exploring the world of software development.
+- 🚀 Building projects and experimenting with new technologies.
+- 🎯 Focused on growing one step at a time.
+- 🧠 Curious mind, beginner mindset, endless possibilities.
+
+```text
+[STATUS] : LEARNING MODE ACTIVATED
+[MISSION] : BUILD SOMETHING AWESOME
+[ENERGY] : 100% CURIOSITY
+```
 
 ---
 
-<!-- ============================================================ -->
-<!-- 02 // LINKS & SOCIAL CONNECTIONS                             -->
-<!-- ============================================================ -->
-### `02 // WARP_ZONES`
+## 🟢 02 // LINKS
+
 ```bash
 $ ls ~/digital-footprint
 ```
 
-<div align="left">
-  <a href="https://github.com/25f2001713">
-    <img src="https://img.shields.io/badge/GitHub-25f2001713-181717?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0D1117" alt="GitHub" />
-  </a>
-  <a href="https://github.com/DM-Coder-2007">
-    <img src="https://img.shields.io/badge/Main_Hub-DM--Coder--2007-181717?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117" alt="Main GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/debansu-mondal-1811013a8">
-    <img src="https://img.shields.io/badge/LinkedIn-debansu--mondal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/debansu_007">
-    <img src="https://img.shields.io/badge/Instagram-debansu__007-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117" alt="Instagram" />
-  </a>
-  <a href="mailto:25f2001713@ds.study.iitm.ac.in">
-    <img src="https://img.shields.io/badge/Email-25f2001713%40ds.study.iitm.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
-  </a>
-</div>
+| Platform | Link |
+|:---|:---|
+| 🌐 Portfolio | [Coming Soon](#) |
+| 📝 Blog | [Coming Soon](#) |
+| 📄 Resume | [Coming Soon](#) |
+| 🐙 GitHub | [25f2001713](https://github.com/25f2001713) |
 
 ---
 
-<!-- ============================================================ -->
-<!-- 03 // SKILLS & ATTRIBUTES                                    -->
-<!-- ============================================================ -->
-### `03 // SKILL_TREE`
+## 🟢 03 // SOCIAL CONNECTIONS
+
 ```bash
-$ ./load_stats.sh --format=rpg
-```
-
-| Attribute | Level Bar | Status |
-| :--- | :--- | :--- |
-| **Problem Solving & Logic** | `███████░░░` 70% | `LEVELING UP` |
-| **Full-Stack Development** | `████████░░` 80% | `EQUIPPED` |
-| **Data Science & ML** | `██████░░░░` 60% | `EXPLORING` |
-| **Rapid Learning** | `█████████░` 90% | `PASSIVE BUFF` |
-| **Teamwork & Design** | `████████░░` 80% | `CO-OP READY` |
-
----
-
-<!-- ============================================================ -->
-<!-- 04 // TECH INVENTORY                                         -->
-<!-- ============================================================ -->
-### `04 // TECH_INVENTORY`
-```bash
-$ tech_stack --list --equipped
-```
-
-**`[ LANGUAGES ]`**<br>
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=39FF14)
-![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FFC90E)
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F0FF)
-![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=39FF14)
-
-**`[ FRAMEWORKS & DATA ]`**<br>
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=013243)
-
-**`[ TOOLS & PLATFORMS ]`**<br>
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux_WSL-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E)
-
----
-
-<!-- ============================================================ -->
-<!-- 05 // FEATURED QUESTS (REPOS)                                -->
-<!-- ============================================================ -->
-### `05 // FEATURED_QUESTS`
-```bash
-$ ls -la ~/pinned-repos
-```
-
-| Quest | Description | Stack |
-| :--- | :--- | :--- |
-| **[`exam-manage-portal`](https://github.com/25f2001713/exam-manage-portal)** | Full-stack examination management web portal built for IIT Madras BS coursework (`mad1-exam-portal`). | `Python` `Flask` `SQLAlchemy` |
-| **[`Memori`](https://github.com/25f2001713/Memori)** | Forked from `MemoriLabs/Memori` — LLM-agnostic, agent-native memory infrastructure for persistent state. | `Python` `AI/LLM` |
-| **[`25f2001713`](https://github.com/25f2001713/25f2001713)** | This retro-terminal & pixel-art profile HQ. | `Markdown` `SVG` |
-
----
-
-<!-- ============================================================ -->
-<!-- 06 // PLAYABLE SIGNAL & STATS                                -->
-<!-- ============================================================ -->
-### `06 // ARCADE_TELEMETRY`
-```text
-> CONTRIBUTION ACTIVITY CONVERTED TO PLAYABLE SIGNAL_
+$ connect --social
 ```
 
 <div align="center">
 
-<!-- Streak Stats (Dark Neon Green Retro Theme) -->
-<img src="https://streak-stats.demolab.com?user=25f2001713&theme=dark&background=0D1117&border=39FF14&stroke=39FF14&ring=39FF14&fire=FFC90E&currStreakLabel=39FF14&sideLabels=39FF14&currStreakNum=00F0FF&sideNums=39FF14&dates=8B949E" alt="GitHub Streak" width="75%" />
+<a href="https://github.com/25f2001713">
+<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
-<br/><br/>
+<a href="#">
+<img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black" />
+</a>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=25f2001713&bg_color=0D1117&color=39FF14&line=39FF14&point=00F0FF&area=true&area_color=39FF14&hide_border=false&border_color=39FF14" alt="Debansu's Contribution Graph" width="95%" />
+<a href="#">
+<img src="https://img.shields.io/badge/Instagram-00FF41?style=for-the-badge&logo=instagram&logoColor=black" />
+</a>
+
+<a href="#">
+<img src="https://img.shields.io/badge/X-00FF41?style=for-the-badge&logo=x&logoColor=black" />
+</a>
+
+</div>
+
+*More connections coming soon...*
+
+---
+
+## 🟢 04 // SKILLS
+
+```bash
+$ ./load_skills.sh
+```
+
+| Skill | Level |
+|:---|:---|
+| Problem Solving | 🌱 Beginner |
+| Logical Thinking | 🌱 Beginner |
+| Learning New Things | ⚡ Growing |
+| Teamwork | ⚡ Growing |
+| Communication | ⚡ Growing |
+
+> Still learning, still experimenting, still evolving.
+
+---
+
+## 🟢 05 // TECHNOLOGIES I KNOW
+
+```bash
+$ tech_stack --list
+```
+
+### Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js&theme=dark" />
+</p>
+
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+</p>
+
+*Currently exploring these technologies and expanding my toolkit.*
+
+---
+
+## 🟢 06 // PLAYABLE SIGNALSAVE
+
+### `> CONTRIBUTION ACTIVITY TURNED INTO A PLAYABLE SIGNAL_`
+
+```text
+╔══════════════════════════════════════╗
+║          PLAYABLE SIGNALSAVE         ║
+╠══════════════════════════════════════╣
+║                                      ║
+║   GITHUB ACTIVITY  >>>  SIGNAL       ║
+║                                      ║
+║   COMMITS       ▓▓▓▓▓▓▓▓░░           ║
+║   CONTRIBUTIONS ▓▓▓▓▓▓▓░░░           ║
+║   CONSISTENCY   ▓▓▓▓▓▓▓▓▓░           ║
+║                                      ║
+║   [ SIGNAL GENERATED ]               ║
+║   [ READY TO PLAY ]                  ║
+║                                      ║
+╚══════════════════════════════════════╝
+```
+
+🎧 **Your contributions are more than green squares. They're a signal of your coding journey.**
+
+Turn your GitHub contribution activity into a playable experience.
+
+<div align="center">
+
+<a href="https://github.com/25f2001713">
+<img src="https://img.shields.io/badge/▶_EXPLORE_MY_GITHUB_ACTIVITY-00FF41?style=for-the-badge&logoColor=black" />
+</a>
 
 </div>
 
 ---
 
-<!-- ============================================================ -->
-<!-- 07 // FOOTER                                                 -->
-<!-- ============================================================ -->
+## 🟢 07 // GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=25f2001713&show_icons=true&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41&border_color=00FF41" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=25f2001713&layout=compact&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&text_color=00FF41&border_color=00FF41" />
+
+<img width="80%" src="https://streak-stats.demolab.com?user=25f2001713&theme=chartreuse-dark&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&border=00FF41" />
+
+</div>
+
+---
+
+## 🟢 08 // CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=25f2001713&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
 <div align="center">
 
 ```text
-▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-█  GAME OVER? NO. JUST LEVELING UP.       █
-█  KEEP LEARNING • BUILDING • DEBUGGING   █
-▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-01001000 01000001 01000011 01001011
+╔══════════════════════════════════════════╗
+║                                          ║
+║   THANKS FOR VISITING MY PROFILE!        ║
+║                                          ║
+║   KEEP LEARNING. KEEP BUILDING.          ║
+║   KEEP DEBUGGING.                        ║
+║                                          ║
+║   > THE MATRIX IS JUST THE BEGINNING_    ║
+║                                          ║
+╚══════════════════════════════════════════╝
 ```
 
-**`> PRESS ANY KEY TO FOLLOW MY JOURNEY_`**
+### `01001000 01000001 01000011 01001011`
+
+**Made with 💚, curiosity & countless lines of code.**
+
+⭐ Feel free to explore my repositories and follow my journey!
 
 </div>
